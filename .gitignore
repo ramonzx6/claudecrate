@@ -1,0 +1,5 @@
+claude_config
+spec.md
+docker-compose.devcontainer.yml
+Dockerfile-devcontainer
+claudecrate
